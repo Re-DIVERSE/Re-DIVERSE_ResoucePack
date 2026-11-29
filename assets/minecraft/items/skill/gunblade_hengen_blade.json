@@ -4,7 +4,7 @@
     "models": [
       {
         "type": "minecraft:model",
-        "model": "minecraft:skill/gunblade_hengenblade"
+        "model": "minecraft:skill/gunblade_hengen_blade"
       },
       {
         "type": "minecraft:range_dispatch",
